@@ -1,5 +1,4 @@
-
-[shopware plugin](https://github.com/AlphaSoftwareSolutions/alternativeLieferadresseEntfernen/backgrounder.png)
+![](alternativeLieferadresseEntfernen/backgrounder.png)
 1. Datei als Zip hier auf den Desktop downloaden.
 1. In's Shopware Backend einloggen.
 1. Menü Punkt->Einstellungen->Plugin Manager wählen-> Plugin installieren
