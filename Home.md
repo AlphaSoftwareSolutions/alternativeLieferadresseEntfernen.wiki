@@ -1,5 +1,4 @@
-
-![](https://raw.githubusercontent.com/AlphaSoftwareSolutions/alternativeLieferadresseEntfernen/master/backgrounder.png)
+![Shopware Plugin](https://raw.githubusercontent.com/AlphaSoftwareSolutions/alternativeLieferadresseEntfernen/master/backgrounder1.png)
 
 1. Datei als Zip hier auf den Desktop downloaden.
 1. In's Shopware Backend einloggen.
