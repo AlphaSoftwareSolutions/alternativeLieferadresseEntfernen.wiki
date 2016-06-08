@@ -24,5 +24,5 @@ Haben Sie Fragen? Kein Problem! Diese können Sie gerne per E-Mail oder auch tel
 
 info@1alpha-it.de  
 "http://1alpha-it.de/":1 Alpha IT München Consulting
-Facebook: "https://www.facebook.com/edib.isic":Facebook Edib Isic
+"https://www.facebook.com/edib.isic":Facebook
 0174 / 403 7672 Support
